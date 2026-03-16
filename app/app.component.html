@@ -1,0 +1,32 @@
+<mat-card>
+	<div class="mydiv">
+		<button mat-raised-button color="primary" (click)="onClickMe()">Click me!</button> {{clickMessage}}
+	</div>
+</mat-card>
+<br>
+<mat-card>
+<div class="mydiv">
+<input type="text" (keyup)="updateField($event)" />
+</div>
+</mat-card>
+<br>
+<mat-card>
+<div class="mydiv">
+<input type="text" (keyup)="updateField2($event)" />
+</div>
+</mat-card>
+<br>
+<mat-card>
+<div class="mydiv">
+<input type="text" (keyup)="updateField3($event)" />
+</div>
+</mat-card>
+<br>
+<mat-card>
+<div class="mydiv">
+<input type="text" (keyup.enter)="updateField4($event)" />
+</div>
+</mat-card>
+
+
+
